@@ -1,0 +1,10 @@
+target/
+.git/
+.gitignore
+.idea/
+*.md
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
