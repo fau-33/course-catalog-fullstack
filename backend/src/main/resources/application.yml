@@ -18,6 +18,9 @@ spring:
   mvc:
     problemdetails:
       enabled: true
+  docker:
+    compose:
+      enabled: false
 
 app:
   cors:
